@@ -15,5 +15,9 @@ Using table function as loop's abstraction: functional mapping (SW vs base point
 ## Rainbow
 - somewhere in between
 
+## Scale free
+- Tom showed me the picture of waterfall 
+- only nature can produce full fractal
+
 ## Two ways to improve SIR: coflow and SEIR 
 - screen function
