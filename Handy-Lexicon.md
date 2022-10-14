@@ -1,5 +1,8 @@
 List of pure Bayes lexicon is in https://statmodeling.stat.columbia.edu/2009/05/24/handy_statistic/
 
+## Pinoccio
+- sin vs exponential grwoth? 
+
 ## Dynamic aggregation
 - to prevent gardens of forking path in modeling hetereogenity (relevant to Best cluster may not come from clustering)
 
