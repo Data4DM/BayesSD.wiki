@@ -3,6 +3,8 @@ List of pure Bayes lexicon is in https://statmodeling.stat.columbia.edu/2009/05/
 ## Pinoccio
 - sin vs exponential grwoth? 
 - multimodality might be not relevant to your problem
+![image](https://user-images.githubusercontent.com/30194633/195950493-ed6dcc31-823d-4848-bba0-bcd8f55e727f.png)
+
 
 ## Dynamic aggregation
 - to prevent gardens of forking path in modeling hetereogenity (relevant to Best cluster may not come from clustering)
